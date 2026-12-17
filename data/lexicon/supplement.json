@@ -1,0 +1,1830 @@
+[
+  {
+    "group": "基数词",
+    "word": "one",
+    "gloss": "一",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "two",
+    "gloss": "二",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "three",
+    "gloss": "三",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "four",
+    "gloss": "四",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "five",
+    "gloss": "五",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "six",
+    "gloss": "六",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "seven",
+    "gloss": "七",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "eight",
+    "gloss": "八",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "nine",
+    "gloss": "九",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "ten",
+    "gloss": "十",
+    "page": 128
+  },
+  {
+    "group": "基数词",
+    "word": "eleven",
+    "gloss": "十一",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "twelve",
+    "gloss": "十二",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "thirteen",
+    "gloss": "十三",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "fourteen",
+    "gloss": "十四",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "fifteen",
+    "gloss": "十五",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "sixteen",
+    "gloss": "十六",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "seventeen",
+    "gloss": "十七",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "eighteen",
+    "gloss": "十八",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "nineteen",
+    "gloss": "十九",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "twenty",
+    "gloss": "二十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "thirty",
+    "gloss": "三十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "forty",
+    "gloss": "四十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "fifty",
+    "gloss": "五十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "sixty",
+    "gloss": "六十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "seventy",
+    "gloss": "七十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "eighty",
+    "gloss": "八十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "ninety",
+    "gloss": "九十",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "hundred",
+    "gloss": "一百",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "thousand",
+    "gloss": "一千",
+    "page": 129
+  },
+  {
+    "group": "基数词",
+    "word": "million",
+    "gloss": "一百万",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "first",
+    "gloss": "第一",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "second",
+    "gloss": "第二",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "third",
+    "gloss": "第三",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "fourth",
+    "gloss": "第四",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "fifth",
+    "gloss": "第五",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "sixth",
+    "gloss": "第六",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "seventh",
+    "gloss": "第七",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "eighth",
+    "gloss": "第八",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "ninth",
+    "gloss": "第九",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "tenth",
+    "gloss": "第十",
+    "page": 128
+  },
+  {
+    "group": "序数词",
+    "word": "eleventh",
+    "gloss": "第十一",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "twelfth",
+    "gloss": "第十二",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "thirteenth",
+    "gloss": "第十三",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "fourteenth",
+    "gloss": "第十四",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "fifteenth",
+    "gloss": "第十五",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "sixteenth",
+    "gloss": "第十六",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "seventeenth",
+    "gloss": "第十七",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "eighteenth",
+    "gloss": "第十八",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "nineteenth",
+    "gloss": "第十九",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "twentieth",
+    "gloss": "第二十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "thirtieth",
+    "gloss": "第三十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "fortieth",
+    "gloss": "第四十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "fiftieth",
+    "gloss": "第五十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "sixtieth",
+    "gloss": "第六十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "seventieth",
+    "gloss": "第七十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "eightieth",
+    "gloss": "第八十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "ninetieth",
+    "gloss": "第九十",
+    "page": 129
+  },
+  {
+    "group": "序数词",
+    "word": "hundredth",
+    "gloss": "第一百",
+    "page": 129
+  },
+  {
+    "group": "月份",
+    "word": "January",
+    "gloss": "一月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "February",
+    "gloss": "二月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "March",
+    "gloss": "三月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "April",
+    "gloss": "四月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "May",
+    "gloss": "五月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "June",
+    "gloss": "六月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "July",
+    "gloss": "七月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "August",
+    "gloss": "八月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "September",
+    "gloss": "九月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "October",
+    "gloss": "十月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "November",
+    "gloss": "十一月",
+    "page": 130
+  },
+  {
+    "group": "月份",
+    "word": "December",
+    "gloss": "十二月",
+    "page": 130
+  },
+  {
+    "group": "星期",
+    "word": "Monday",
+    "gloss": "星期一",
+    "page": 130
+  },
+  {
+    "group": "星期",
+    "word": "Tuesday",
+    "gloss": "星期二",
+    "page": 130
+  },
+  {
+    "group": "星期",
+    "word": "Wednesday",
+    "gloss": "星期三",
+    "page": 130
+  },
+  {
+    "group": "星期",
+    "word": "Thursday",
+    "gloss": "星期四",
+    "page": 130
+  },
+  {
+    "group": "星期",
+    "word": "Friday",
+    "gloss": "星期五",
+    "page": 130
+  },
+  {
+    "group": "星期",
+    "word": "Saturday",
+    "gloss": "星期六",
+    "page": 130
+  },
+  {
+    "group": "星期",
+    "word": "Sunday",
+    "gloss": "星期日",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Africa",
+    "gloss": "非洲",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "African",
+    "gloss": "非洲人、非洲的",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "America",
+    "gloss": "美国、美洲",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "American",
+    "gloss": "美国人、美国的",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Antarctica",
+    "gloss": "南极洲",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Asia",
+    "gloss": "亚洲",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Asian",
+    "gloss": "亚洲人、亚洲的",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Australia",
+    "gloss": "澳大利亚",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Australian",
+    "gloss": "澳大利亚人、澳大利亚的",
+    "page": 130
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Britain",
+    "gloss": "英国",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "British",
+    "gloss": "英国的、英国人",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Canada",
+    "gloss": "加拿大",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Canadian",
+    "gloss": "加拿大人、加拿大的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "China",
+    "gloss": "中国",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Chinese",
+    "gloss": "中国人、汉语、中国的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "England",
+    "gloss": "英格兰",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "English",
+    "gloss": "英语、英格兰的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Europe",
+    "gloss": "欧洲",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "European",
+    "gloss": "欧洲人、欧洲的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "France",
+    "gloss": "法国",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "French",
+    "gloss": "法语、法国的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Germany",
+    "gloss": "德国",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "German",
+    "gloss": "德国人、德语、德国的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "India",
+    "gloss": "印度",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Indian",
+    "gloss": "印度人、印度的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Italy",
+    "gloss": "意大利",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Italian",
+    "gloss": "意大利人、意大利语、意大利的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Japan",
+    "gloss": "日本",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Japanese",
+    "gloss": "日本人、日语、日本的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "London",
+    "gloss": "伦敦",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "New York",
+    "gloss": "纽约",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "New Zealand",
+    "gloss": "新西兰",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "New Zealander",
+    "gloss": "新西兰人",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Paris",
+    "gloss": "巴黎",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Russia",
+    "gloss": "俄罗斯",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Russian",
+    "gloss": "俄罗斯人、俄语、俄罗斯的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Singapore",
+    "gloss": "新加坡",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "Singaporean",
+    "gloss": "新加坡人、新加坡的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "South Africa",
+    "gloss": "南非",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "South African",
+    "gloss": "南非人、南非的",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "The Atlantic Ocean",
+    "gloss": "大西洋",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "The Indian Ocean",
+    "gloss": "印度洋",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "The Pacific Ocean",
+    "gloss": "太平洋",
+    "page": 131
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "The United Kingdom",
+    "gloss": "英国",
+    "page": 131,
+    "full": "UK"
+  },
+  {
+    "group": "地理名称与相关词（举例）",
+    "word": "The United States of America",
+    "gloss": "美国",
+    "page": 131,
+    "full": "USA"
+  },
+  {
+    "group": "国家与组织缩写（举例）",
+    "word": "CPC",
+    "gloss": "中国共产党",
+    "page": 132,
+    "full": "Communist Party of China"
+  },
+  {
+    "group": "国家与组织缩写（举例）",
+    "word": "PLA",
+    "gloss": "中国人民解放军",
+    "page": 132,
+    "full": "People's Liberation Army"
+  },
+  {
+    "group": "国家与组织缩写（举例）",
+    "word": "PRC",
+    "gloss": "中华人民共和国",
+    "page": 132,
+    "full": "People's Republic of China"
+  },
+  {
+    "group": "国家与组织缩写（举例）",
+    "word": "UN",
+    "gloss": "联合国",
+    "page": 132,
+    "full": "United Nations"
+  },
+  {
+    "group": "国家与组织缩写（举例）",
+    "word": "UNESCO",
+    "gloss": "联合国教科文组织",
+    "page": 132,
+    "full": "United Nations Educational, Scientific and Cultural Organization"
+  },
+  {
+    "group": "国家与组织缩写（举例）",
+    "word": "WHO",
+    "gloss": "世界卫生组织",
+    "page": 132,
+    "full": "World Health Organization"
+  },
+  {
+    "group": "国家与组织缩写（举例）",
+    "word": "WTO",
+    "gloss": "世界贸易组织",
+    "page": 132,
+    "full": "World Trade Organization"
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Children's Day",
+    "gloss": "儿童节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Double Ninth Festival",
+    "gloss": "重阳节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Dragon Boat Festival",
+    "gloss": "端午节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Labour Day",
+    "gloss": "劳动节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Lantern Festival",
+    "gloss": "元宵节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Mid-Autumn Festival",
+    "gloss": "中秋节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "National Day",
+    "gloss": "国庆节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "New Year's Day",
+    "gloss": "元旦",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "PLA Day",
+    "gloss": "建军节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Spring Festival",
+    "gloss": "春节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Teachers' Day",
+    "gloss": "教师节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Tomb-sweeping Day",
+    "gloss": "清明节",
+    "page": 132
+  },
+  {
+    "group": "节日（举例）",
+    "word": "Women's Day",
+    "gloss": "妇女节",
+    "page": 132
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "Mount Huangshan",
+    "gloss": "黄山",
+    "page": 132
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "Mount Qomolangma",
+    "gloss": "珠穆朗玛峰",
+    "page": 132
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "Mount Taishan",
+    "gloss": "泰山",
+    "page": 132
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "The Changjiang River",
+    "gloss": "长江",
+    "page": 132,
+    "full": "The Yangtze River"
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "The Great Wall",
+    "gloss": "长城",
+    "page": 132
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "The Palace Museum",
+    "gloss": "故宫博物院",
+    "page": 132
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "The Yellow River",
+    "gloss": "黄河",
+    "page": 132
+  },
+  {
+    "group": "地名景点（举例）",
+    "word": "Tian'anmen Square",
+    "gloss": "天安门广场",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "Beijing opera",
+    "gloss": "京剧",
+    "page": 132,
+    "full": "Peking opera"
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "Beijing roast duck",
+    "gloss": "北京烤鸭",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "hot pot",
+    "gloss": "火锅",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "lunar calendar",
+    "gloss": "农历",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "mooncake",
+    "gloss": "月饼",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "paper-cut",
+    "gloss": "剪纸作品",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "qipao",
+    "gloss": "旗袍",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "Spring Festival couplets",
+    "gloss": "春联",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "spring roll",
+    "gloss": "春卷",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "The Silk Road",
+    "gloss": "丝绸之路",
+    "page": 132
+  },
+  {
+    "group": "文化专名（举例）",
+    "word": "Traditional Chinese Medicine",
+    "gloss": "中医药",
+    "page": 132,
+    "full": "TCM"
+  },
+  {
+    "group": "不规则动词",
+    "word": "awake",
+    "gloss": "醒来",
+    "page": 133,
+    "past": "awoke",
+    "participle": "awoken"
+  },
+  {
+    "group": "不规则动词",
+    "word": "be",
+    "gloss": "是、在",
+    "page": 133,
+    "past": "was / were",
+    "participle": "been",
+    "full": "am, is, are"
+  },
+  {
+    "group": "不规则动词",
+    "word": "bear",
+    "gloss": "生育、承受",
+    "page": 133,
+    "past": "bore",
+    "participle": "born / borne"
+  },
+  {
+    "group": "不规则动词",
+    "word": "beat",
+    "gloss": "敲打、打败",
+    "page": 133,
+    "past": "beat",
+    "participle": "beaten"
+  },
+  {
+    "group": "不规则动词",
+    "word": "become",
+    "gloss": "变成",
+    "page": 133,
+    "past": "became",
+    "participle": "become"
+  },
+  {
+    "group": "不规则动词",
+    "word": "begin",
+    "gloss": "开始",
+    "page": 133,
+    "past": "began",
+    "participle": "begun"
+  },
+  {
+    "group": "不规则动词",
+    "word": "bleed",
+    "gloss": "流血",
+    "page": 133,
+    "past": "bled",
+    "participle": "bled"
+  },
+  {
+    "group": "不规则动词",
+    "word": "blow",
+    "gloss": "吹",
+    "page": 133,
+    "past": "blew",
+    "participle": "blown"
+  },
+  {
+    "group": "不规则动词",
+    "word": "break",
+    "gloss": "打破",
+    "page": 133,
+    "past": "broke",
+    "participle": "broken"
+  },
+  {
+    "group": "不规则动词",
+    "word": "bring",
+    "gloss": "带来",
+    "page": 133,
+    "past": "brought",
+    "participle": "brought"
+  },
+  {
+    "group": "不规则动词",
+    "word": "build",
+    "gloss": "建造",
+    "page": 133,
+    "past": "built",
+    "participle": "built"
+  },
+  {
+    "group": "不规则动词",
+    "word": "burn",
+    "gloss": "燃烧",
+    "page": 133,
+    "past": "burnt / burned",
+    "participle": "burnt / burned"
+  },
+  {
+    "group": "不规则动词",
+    "word": "buy",
+    "gloss": "买",
+    "page": 133,
+    "past": "bought",
+    "participle": "bought"
+  },
+  {
+    "group": "不规则动词",
+    "word": "can",
+    "gloss": "能、会",
+    "page": 133,
+    "past": "could",
+    "participle": "—"
+  },
+  {
+    "group": "不规则动词",
+    "word": "catch",
+    "gloss": "接住、赶上",
+    "page": 133,
+    "past": "caught",
+    "participle": "caught"
+  },
+  {
+    "group": "不规则动词",
+    "word": "choose",
+    "gloss": "选择",
+    "page": 133,
+    "past": "chose",
+    "participle": "chosen"
+  },
+  {
+    "group": "不规则动词",
+    "word": "come",
+    "gloss": "来",
+    "page": 133,
+    "past": "came",
+    "participle": "come"
+  },
+  {
+    "group": "不规则动词",
+    "word": "cost",
+    "gloss": "花费",
+    "page": 133,
+    "past": "cost",
+    "participle": "cost"
+  },
+  {
+    "group": "不规则动词",
+    "word": "cut",
+    "gloss": "切、剪",
+    "page": 133,
+    "past": "cut",
+    "participle": "cut"
+  },
+  {
+    "group": "不规则动词",
+    "word": "deal",
+    "gloss": "处理",
+    "page": 133,
+    "past": "dealt",
+    "participle": "dealt"
+  },
+  {
+    "group": "不规则动词",
+    "word": "dig",
+    "gloss": "挖",
+    "page": 133,
+    "past": "dug",
+    "participle": "dug"
+  },
+  {
+    "group": "不规则动词",
+    "word": "do",
+    "gloss": "做",
+    "page": 133,
+    "past": "did",
+    "participle": "done"
+  },
+  {
+    "group": "不规则动词",
+    "word": "draw",
+    "gloss": "画、拉",
+    "page": 134,
+    "past": "drew",
+    "participle": "drawn"
+  },
+  {
+    "group": "不规则动词",
+    "word": "dream",
+    "gloss": "做梦",
+    "page": 134,
+    "past": "dreamt / dreamed",
+    "participle": "dreamt / dreamed"
+  },
+  {
+    "group": "不规则动词",
+    "word": "drink",
+    "gloss": "喝",
+    "page": 134,
+    "past": "drank",
+    "participle": "drunk"
+  },
+  {
+    "group": "不规则动词",
+    "word": "drive",
+    "gloss": "驾驶",
+    "page": 134,
+    "past": "drove",
+    "participle": "driven"
+  },
+  {
+    "group": "不规则动词",
+    "word": "eat",
+    "gloss": "吃",
+    "page": 134,
+    "past": "ate",
+    "participle": "eaten"
+  },
+  {
+    "group": "不规则动词",
+    "word": "fall",
+    "gloss": "落下",
+    "page": 134,
+    "past": "fell",
+    "participle": "fallen"
+  },
+  {
+    "group": "不规则动词",
+    "word": "feed",
+    "gloss": "喂养",
+    "page": 134,
+    "past": "fed",
+    "participle": "fed"
+  },
+  {
+    "group": "不规则动词",
+    "word": "feel",
+    "gloss": "感觉",
+    "page": 134,
+    "past": "felt",
+    "participle": "felt"
+  },
+  {
+    "group": "不规则动词",
+    "word": "fight",
+    "gloss": "争斗",
+    "page": 134,
+    "past": "fought",
+    "participle": "fought"
+  },
+  {
+    "group": "不规则动词",
+    "word": "find",
+    "gloss": "找到",
+    "page": 134,
+    "past": "found",
+    "participle": "found"
+  },
+  {
+    "group": "不规则动词",
+    "word": "fly",
+    "gloss": "飞",
+    "page": 134,
+    "past": "flew",
+    "participle": "flown"
+  },
+  {
+    "group": "不规则动词",
+    "word": "forget",
+    "gloss": "忘记",
+    "page": 134,
+    "past": "forgot",
+    "participle": "forgotten"
+  },
+  {
+    "group": "不规则动词",
+    "word": "freeze",
+    "gloss": "结冰",
+    "page": 134,
+    "past": "froze",
+    "participle": "frozen"
+  },
+  {
+    "group": "不规则动词",
+    "word": "get",
+    "gloss": "得到",
+    "page": 134,
+    "past": "got",
+    "participle": "got / gotten"
+  },
+  {
+    "group": "不规则动词",
+    "word": "give",
+    "gloss": "给",
+    "page": 134,
+    "past": "gave",
+    "participle": "given"
+  },
+  {
+    "group": "不规则动词",
+    "word": "go",
+    "gloss": "去",
+    "page": 134,
+    "past": "went",
+    "participle": "gone"
+  },
+  {
+    "group": "不规则动词",
+    "word": "grow",
+    "gloss": "生长",
+    "page": 134,
+    "past": "grew",
+    "participle": "grown"
+  },
+  {
+    "group": "不规则动词",
+    "word": "hang",
+    "gloss": "悬挂",
+    "page": 134,
+    "past": "hung",
+    "participle": "hung"
+  },
+  {
+    "group": "不规则动词",
+    "word": "have",
+    "gloss": "有",
+    "page": 134,
+    "past": "had",
+    "participle": "had"
+  },
+  {
+    "group": "不规则动词",
+    "word": "hear",
+    "gloss": "听见",
+    "page": 134,
+    "past": "heard",
+    "participle": "heard"
+  },
+  {
+    "group": "不规则动词",
+    "word": "hide",
+    "gloss": "躲藏",
+    "page": 134,
+    "past": "hid",
+    "participle": "hidden"
+  },
+  {
+    "group": "不规则动词",
+    "word": "hit",
+    "gloss": "碰、击中",
+    "page": 134,
+    "past": "hit",
+    "participle": "hit"
+  },
+  {
+    "group": "不规则动词",
+    "word": "hold",
+    "gloss": "握住、举行",
+    "page": 134,
+    "past": "held",
+    "participle": "held"
+  },
+  {
+    "group": "不规则动词",
+    "word": "hurt",
+    "gloss": "使疼痛",
+    "page": 134,
+    "past": "hurt",
+    "participle": "hurt"
+  },
+  {
+    "group": "不规则动词",
+    "word": "keep",
+    "gloss": "保持",
+    "page": 135,
+    "past": "kept",
+    "participle": "kept"
+  },
+  {
+    "group": "不规则动词",
+    "word": "know",
+    "gloss": "知道",
+    "page": 135,
+    "past": "knew",
+    "participle": "known"
+  },
+  {
+    "group": "不规则动词",
+    "word": "lay",
+    "gloss": "放置、下蛋",
+    "page": 135,
+    "past": "laid",
+    "participle": "laid"
+  },
+  {
+    "group": "不规则动词",
+    "word": "lead",
+    "gloss": "带领",
+    "page": 135,
+    "past": "led",
+    "participle": "led"
+  },
+  {
+    "group": "不规则动词",
+    "word": "learn",
+    "gloss": "学习",
+    "page": 135,
+    "past": "learnt / learned",
+    "participle": "learnt / learned"
+  },
+  {
+    "group": "不规则动词",
+    "word": "leave",
+    "gloss": "离开",
+    "page": 135,
+    "past": "left",
+    "participle": "left"
+  },
+  {
+    "group": "不规则动词",
+    "word": "lend",
+    "gloss": "借出",
+    "page": 135,
+    "past": "lent",
+    "participle": "lent"
+  },
+  {
+    "group": "不规则动词",
+    "word": "let",
+    "gloss": "让",
+    "page": 135,
+    "past": "let",
+    "participle": "let"
+  },
+  {
+    "group": "不规则动词",
+    "word": "lie",
+    "gloss": "躺",
+    "page": 135,
+    "past": "lay",
+    "participle": "lain"
+  },
+  {
+    "group": "不规则动词",
+    "word": "light",
+    "gloss": "点亮",
+    "page": 135,
+    "past": "lit / lighted",
+    "participle": "lit / lighted"
+  },
+  {
+    "group": "不规则动词",
+    "word": "lose",
+    "gloss": "丢失",
+    "page": 135,
+    "past": "lost",
+    "participle": "lost"
+  },
+  {
+    "group": "不规则动词",
+    "word": "make",
+    "gloss": "制作",
+    "page": 135,
+    "past": "made",
+    "participle": "made"
+  },
+  {
+    "group": "不规则动词",
+    "word": "may",
+    "gloss": "可能、可以",
+    "page": 135,
+    "past": "might",
+    "participle": "—"
+  },
+  {
+    "group": "不规则动词",
+    "word": "mean",
+    "gloss": "意味着",
+    "page": 135,
+    "past": "meant",
+    "participle": "meant"
+  },
+  {
+    "group": "不规则动词",
+    "word": "meet",
+    "gloss": "遇见",
+    "page": 135,
+    "past": "met",
+    "participle": "met"
+  },
+  {
+    "group": "不规则动词",
+    "word": "mistake",
+    "gloss": "误认",
+    "page": 135,
+    "past": "mistook",
+    "participle": "mistaken"
+  },
+  {
+    "group": "不规则动词",
+    "word": "must",
+    "gloss": "必须",
+    "page": 135,
+    "past": "must",
+    "participle": "—"
+  },
+  {
+    "group": "不规则动词",
+    "word": "pay",
+    "gloss": "付钱",
+    "page": 135,
+    "past": "paid",
+    "participle": "paid"
+  },
+  {
+    "group": "不规则动词",
+    "word": "put",
+    "gloss": "放",
+    "page": 135,
+    "past": "put",
+    "participle": "put"
+  },
+  {
+    "group": "不规则动词",
+    "word": "read",
+    "gloss": "读",
+    "page": 135,
+    "past": "read",
+    "participle": "read",
+    "note": "原形读 /riːd/，过去式和过去分词读 /red/。"
+  },
+  {
+    "group": "不规则动词",
+    "word": "ride",
+    "gloss": "骑",
+    "page": 135,
+    "past": "rode",
+    "participle": "ridden"
+  },
+  {
+    "group": "不规则动词",
+    "word": "ring",
+    "gloss": "响、打电话",
+    "page": 135,
+    "past": "rang",
+    "participle": "rung"
+  },
+  {
+    "group": "不规则动词",
+    "word": "rise",
+    "gloss": "升起",
+    "page": 135,
+    "past": "rose",
+    "participle": "risen"
+  },
+  {
+    "group": "不规则动词",
+    "word": "run",
+    "gloss": "跑",
+    "page": 135,
+    "past": "ran",
+    "participle": "run"
+  },
+  {
+    "group": "不规则动词",
+    "word": "say",
+    "gloss": "说",
+    "page": 136,
+    "past": "said",
+    "participle": "said"
+  },
+  {
+    "group": "不规则动词",
+    "word": "see",
+    "gloss": "看见",
+    "page": 136,
+    "past": "saw",
+    "participle": "seen"
+  },
+  {
+    "group": "不规则动词",
+    "word": "sell",
+    "gloss": "卖",
+    "page": 136,
+    "past": "sold",
+    "participle": "sold"
+  },
+  {
+    "group": "不规则动词",
+    "word": "send",
+    "gloss": "寄、发送",
+    "page": 136,
+    "past": "sent",
+    "participle": "sent"
+  },
+  {
+    "group": "不规则动词",
+    "word": "set",
+    "gloss": "放置、设置",
+    "page": 136,
+    "past": "set",
+    "participle": "set"
+  },
+  {
+    "group": "不规则动词",
+    "word": "shake",
+    "gloss": "摇动",
+    "page": 136,
+    "past": "shook",
+    "participle": "shaken"
+  },
+  {
+    "group": "不规则动词",
+    "word": "shall",
+    "gloss": "将、要",
+    "page": 136,
+    "past": "should",
+    "participle": "—"
+  },
+  {
+    "group": "不规则动词",
+    "word": "shine",
+    "gloss": "发光",
+    "page": 136,
+    "past": "shone",
+    "participle": "shone"
+  },
+  {
+    "group": "不规则动词",
+    "word": "shoot",
+    "gloss": "射门、拍摄",
+    "page": 136,
+    "past": "shot",
+    "participle": "shot"
+  },
+  {
+    "group": "不规则动词",
+    "word": "show",
+    "gloss": "展示",
+    "page": 136,
+    "past": "showed",
+    "participle": "shown"
+  },
+  {
+    "group": "不规则动词",
+    "word": "shut",
+    "gloss": "关闭",
+    "page": 136,
+    "past": "shut",
+    "participle": "shut"
+  },
+  {
+    "group": "不规则动词",
+    "word": "sing",
+    "gloss": "唱",
+    "page": 136,
+    "past": "sang",
+    "participle": "sung"
+  },
+  {
+    "group": "不规则动词",
+    "word": "sit",
+    "gloss": "坐",
+    "page": 136,
+    "past": "sat",
+    "participle": "sat"
+  },
+  {
+    "group": "不规则动词",
+    "word": "sleep",
+    "gloss": "睡",
+    "page": 136,
+    "past": "slept",
+    "participle": "slept"
+  },
+  {
+    "group": "不规则动词",
+    "word": "smell",
+    "gloss": "闻",
+    "page": 136,
+    "past": "smelt / smelled",
+    "participle": "smelt / smelled"
+  },
+  {
+    "group": "不规则动词",
+    "word": "speak",
+    "gloss": "说话",
+    "page": 136,
+    "past": "spoke",
+    "participle": "spoken"
+  },
+  {
+    "group": "不规则动词",
+    "word": "speed",
+    "gloss": "加速",
+    "page": 136,
+    "past": "sped / speeded",
+    "participle": "sped / speeded"
+  },
+  {
+    "group": "不规则动词",
+    "word": "spell",
+    "gloss": "拼写",
+    "page": 136,
+    "past": "spelt / spelled",
+    "participle": "spelt / spelled"
+  },
+  {
+    "group": "不规则动词",
+    "word": "spend",
+    "gloss": "花费、度过",
+    "page": 136,
+    "past": "spent",
+    "participle": "spent"
+  },
+  {
+    "group": "不规则动词",
+    "word": "spread",
+    "gloss": "展开、传播",
+    "page": 136,
+    "past": "spread",
+    "participle": "spread"
+  },
+  {
+    "group": "不规则动词",
+    "word": "stand",
+    "gloss": "站",
+    "page": 136,
+    "past": "stood",
+    "participle": "stood"
+  },
+  {
+    "group": "不规则动词",
+    "word": "steal",
+    "gloss": "偷",
+    "page": 136,
+    "past": "stole",
+    "participle": "stolen"
+  },
+  {
+    "group": "不规则动词",
+    "word": "stick",
+    "gloss": "粘贴",
+    "page": 136,
+    "past": "stuck",
+    "participle": "stuck"
+  },
+  {
+    "group": "不规则动词",
+    "word": "sweep",
+    "gloss": "打扫",
+    "page": 136,
+    "past": "swept",
+    "participle": "swept"
+  },
+  {
+    "group": "不规则动词",
+    "word": "swim",
+    "gloss": "游泳",
+    "page": 137,
+    "past": "swam",
+    "participle": "swum"
+  },
+  {
+    "group": "不规则动词",
+    "word": "take",
+    "gloss": "拿、带走",
+    "page": 137,
+    "past": "took",
+    "participle": "taken"
+  },
+  {
+    "group": "不规则动词",
+    "word": "teach",
+    "gloss": "教",
+    "page": 137,
+    "past": "taught",
+    "participle": "taught"
+  },
+  {
+    "group": "不规则动词",
+    "word": "tell",
+    "gloss": "告诉",
+    "page": 137,
+    "past": "told",
+    "participle": "told"
+  },
+  {
+    "group": "不规则动词",
+    "word": "think",
+    "gloss": "思考",
+    "page": 137,
+    "past": "thought",
+    "participle": "thought"
+  },
+  {
+    "group": "不规则动词",
+    "word": "throw",
+    "gloss": "扔",
+    "page": 137,
+    "past": "threw",
+    "participle": "thrown"
+  },
+  {
+    "group": "不规则动词",
+    "word": "understand",
+    "gloss": "理解",
+    "page": 137,
+    "past": "understood",
+    "participle": "understood"
+  },
+  {
+    "group": "不规则动词",
+    "word": "wake",
+    "gloss": "醒来、叫醒",
+    "page": 137,
+    "past": "woke",
+    "participle": "woken"
+  },
+  {
+    "group": "不规则动词",
+    "word": "wear",
+    "gloss": "穿戴",
+    "page": 137,
+    "past": "wore",
+    "participle": "worn"
+  },
+  {
+    "group": "不规则动词",
+    "word": "will",
+    "gloss": "将、愿意",
+    "page": 137,
+    "past": "would",
+    "participle": "—"
+  },
+  {
+    "group": "不规则动词",
+    "word": "win",
+    "gloss": "赢得",
+    "page": 137,
+    "past": "won",
+    "participle": "won"
+  },
+  {
+    "group": "不规则动词",
+    "word": "write",
+    "gloss": "写",
+    "page": 137,
+    "past": "wrote",
+    "participle": "written"
+  }
+]

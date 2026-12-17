@@ -1,0 +1,3102 @@
+{
+  "ipaDb": {
+    "usually": {
+      "ipa": "/ˈjuːʒuəli/",
+      "pos": "adv."
+    },
+    "every": {
+      "ipa": "/ˈevri/",
+      "pos": "det."
+    },
+    "kind": {
+      "ipa": "/kaɪnd/",
+      "pos": "adj."
+    },
+    "ready": {
+      "ipa": "/ˈredi/",
+      "pos": "adj."
+    },
+    "watch": {
+      "ipa": "/wɒtʃ/",
+      "pos": "v."
+    },
+    "study": {
+      "ipa": "/ˈstʌdi/",
+      "pos": "v."
+    },
+    "wash": {
+      "ipa": "/wɒʃ/",
+      "pos": "v."
+    },
+    "have": {
+      "ipa": "/hæv/",
+      "pos": "v."
+    },
+    "seldom": {
+      "ipa": "/ˈseldəm/",
+      "pos": "adv."
+    },
+    "never": {
+      "ipa": "/ˈnevə(r)/",
+      "pos": "adv."
+    },
+    "draw": {
+      "ipa": "/drɔː/",
+      "pos": "v."
+    },
+    "finish": {
+      "ipa": "/ˈfɪnɪʃ/",
+      "pos": "v."
+    },
+    "rise": {
+      "ipa": "/raɪz/",
+      "pos": "v."
+    },
+    "move": {
+      "ipa": "/muːv/",
+      "pos": "v."
+    },
+    "twice": {
+      "ipa": "/twaɪs/",
+      "pos": "adv."
+    },
+    "east": {
+      "ipa": "/iːst/",
+      "pos": "n."
+    },
+    "listen": {
+      "ipa": "/ˈlɪsn/",
+      "pos": "v."
+    },
+    "moment": {
+      "ipa": "/ˈməʊmənt/",
+      "pos": "n."
+    },
+    "climb": {
+      "ipa": "/klaɪm/",
+      "pos": "v."
+    },
+    "wait": {
+      "ipa": "/weɪt/",
+      "pos": "v."
+    },
+    "swim": {
+      "ipa": "/swɪm/",
+      "pos": "v."
+    },
+    "write": {
+      "ipa": "/raɪt/",
+      "pos": "v."
+    },
+    "shop": {
+      "ipa": "/ʃɒp/",
+      "pos": "v."
+    },
+    "lie": {
+      "ipa": "/laɪ/",
+      "pos": "v."
+    },
+    "rain": {
+      "ipa": "/reɪn/",
+      "pos": "v."
+    },
+    "wear": {
+      "ipa": "/weə(r)/",
+      "pos": "v."
+    },
+    "today": {
+      "ipa": "/təˈdeɪ/",
+      "pos": "adv."
+    },
+    "know": {
+      "ipa": "/nəʊ/",
+      "pos": "v."
+    },
+    "want": {
+      "ipa": "/wɒnt/",
+      "pos": "v."
+    },
+    "smell": {
+      "ipa": "/smel/",
+      "pos": "v."
+    },
+    "take": {
+      "ipa": "/teɪk/",
+      "pos": "v."
+    },
+    "yesterday": {
+      "ipa": "/ˈjestədeɪ/",
+      "pos": "adv."
+    },
+    "ago": {
+      "ipa": "/əˈɡəʊ/",
+      "pos": "adv."
+    },
+    "excited": {
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "pos": "adj."
+    },
+    "absent": {
+      "ipa": "/ˈæbsənt/",
+      "pos": "adj."
+    },
+    "stop": {
+      "ipa": "/stɒp/",
+      "pos": "v."
+    },
+    "carry": {
+      "ipa": "/ˈkæri/",
+      "pos": "v."
+    },
+    "plan": {
+      "ipa": "/plæn/",
+      "pos": "n./v."
+    },
+    "visit": {
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "v."
+    },
+    "buy": {
+      "ipa": "/baɪ/",
+      "pos": "v."
+    },
+    "teach": {
+      "ipa": "/tiːtʃ/",
+      "pos": "v."
+    },
+    "read": {
+      "ipa": "/riːd/",
+      "pos": "v."
+    },
+    "fly": {
+      "ipa": "/flaɪ/",
+      "pos": "v."
+    },
+    "make": {
+      "ipa": "/meɪk/",
+      "pos": "v."
+    },
+    "give": {
+      "ipa": "/ɡɪv/",
+      "pos": "v."
+    },
+    "could": {
+      "ipa": "/kʊd/",
+      "pos": "modal"
+    },
+    "fall": {
+      "ipa": "/fɔːl/",
+      "pos": "v."
+    },
+    "hurt": {
+      "ipa": "/hɜːt/",
+      "pos": "v."
+    },
+    "dream": {
+      "ipa": "/driːm/",
+      "pos": "v./n."
+    },
+    "tomorrow": {
+      "ipa": "/təˈmɒrəʊ/",
+      "pos": "adv."
+    },
+    "tonight": {
+      "ipa": "/təˈnaɪt/",
+      "pos": "adv."
+    },
+    "postcard": {
+      "ipa": "/ˈpəʊstkɑːd/",
+      "pos": "n."
+    },
+    "future": {
+      "ipa": "/ˈfjuːtʃə/",
+      "pos": "n."
+    },
+    "robot": {
+      "ipa": "/ˈrəʊbɒt/",
+      "pos": "n."
+    },
+    "weather": {
+      "ipa": "/ˈweðə(r)/",
+      "pos": "n."
+    },
+    "soon": {
+      "ipa": "/suːn/",
+      "pos": "adv."
+    },
+    "leave": {
+      "ipa": "/liːv/",
+      "pos": "v."
+    },
+    "arrive": {
+      "ipa": "/əˈraɪv/",
+      "pos": "v."
+    },
+    "worry": {
+      "ipa": "/ˈwʌri/",
+      "pos": "v."
+    },
+    "free": {
+      "ipa": "/friː/",
+      "pos": "adj."
+    },
+    "someday": {
+      "ipa": "/ˈsʌmdeɪ/",
+      "pos": "adv."
+    },
+    "promise": {
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "n./v."
+    },
+    "join": {
+      "ipa": "/dʒɔɪn/",
+      "pos": "v."
+    },
+    "middle": {
+      "ipa": "/ˈmɪdl/",
+      "pos": "adj."
+    },
+    "run": {
+      "ipa": "/rʌn/",
+      "pos": "v."
+    },
+    "journey": {
+      "ipa": "/ˈdʒɜːni/",
+      "pos": "n."
+    },
+    "share": {
+      "ipa": "/ʃeə/",
+      "pos": "v."
+    },
+    "hope": {
+      "ipa": "/həʊp/",
+      "pos": "v."
+    },
+    "proud": {
+      "ipa": "/praʊd/",
+      "pos": "adj."
+    },
+    "progress": {
+      "ipa": "/ˈprəʊɡres/",
+      "pos": "n."
+    },
+    "prize": {
+      "ipa": "/praɪz/",
+      "pos": "n."
+    },
+    "test": {
+      "ipa": "/test/",
+      "pos": "v."
+    },
+    "strict": {
+      "ipa": "/strɪkt/",
+      "pos": "adj."
+    },
+    "daily": {
+      "ipa": "/ˈdeɪli/",
+      "pos": "adj."
+    },
+    "service": {
+      "ipa": "/ˈsɜːvɪs/",
+      "pos": "n."
+    },
+    "temperature": {
+      "ipa": "/ˈtemprətʃə/",
+      "pos": "n."
+    },
+    "degree": {
+      "ipa": "/dɪˈɡriː/",
+      "pos": "n."
+    },
+    "mistake": {
+      "ipa": "/mɪˈsteɪk/",
+      "pos": "n."
+    },
+    "calm": {
+      "ipa": "/kɑːm/",
+      "pos": "adj."
+    },
+    "gentleman": {
+      "ipa": "/ˈdʒentlmən/",
+      "pos": "n."
+    },
+    "count": {
+      "ipa": "/kaʊnt/",
+      "pos": "v."
+    },
+    "bank": {
+      "ipa": "/bæŋk/",
+      "pos": "n."
+    },
+    "worth": {
+      "ipa": "/wɜːθ/",
+      "pos": "adj."
+    },
+    "peace": {
+      "ipa": "/piːs/",
+      "pos": "n."
+    },
+    "nature": {
+      "ipa": "/ˈneɪtʃə/",
+      "pos": "n."
+    },
+    "simple": {
+      "ipa": "/ˈsɪmpl/",
+      "pos": "adj."
+    },
+    "basket": {
+      "ipa": "/ˈbɑːskɪt/",
+      "pos": "n."
+    },
+    "brush": {
+      "ipa": "/brʌʃ/",
+      "pos": "n./v."
+    },
+    "compare": {
+      "ipa": "/kəmˈpeə/",
+      "pos": "v."
+    },
+    "umbrella": {
+      "ipa": "/ʌmˈbrelə/",
+      "pos": "n."
+    },
+    "paint": {
+      "ipa": "/peɪnt/",
+      "pos": "v./n."
+    },
+    "offer": {
+      "ipa": "/ˈɒfə/",
+      "pos": "v."
+    },
+    "create": {
+      "ipa": "/kriˈeɪt/",
+      "pos": "v."
+    },
+    "art": {
+      "ipa": "/ɑːt/",
+      "pos": "n."
+    },
+    "clever": {
+      "ipa": "/ˈklevə/",
+      "pos": "adj."
+    },
+    "chance": {
+      "ipa": "/tʃɑːns/",
+      "pos": "n."
+    },
+    "trade": {
+      "ipa": "/treɪd/",
+      "pos": "n./v."
+    },
+    "quiet": {
+      "ipa": "/ˈkwaɪət/",
+      "pos": "adj."
+    },
+    "secret": {
+      "ipa": "/ˈsiːkrət/",
+      "pos": "adj./n."
+    },
+    "garden": {
+      "ipa": "/ˈɡɑːdn/",
+      "pos": "n."
+    },
+    "wake": {
+      "ipa": "/weɪk/",
+      "pos": "v."
+    },
+    "dig": {
+      "ipa": "/dɪɡ/",
+      "pos": "v."
+    },
+    "belong": {
+      "ipa": "/bɪˈlɒŋ/",
+      "pos": "v."
+    },
+    "alive": {
+      "ipa": "/əˈlaɪv/",
+      "pos": "adj."
+    },
+    "ground": {
+      "ipa": "/ɡraʊnd/",
+      "pos": "n."
+    },
+    "fresh": {
+      "ipa": "/freʃ/",
+      "pos": "adj."
+    },
+    "key": {
+      "ipa": "/kiː/",
+      "pos": "n."
+    },
+    "storm": {
+      "ipa": "/stɔːm/",
+      "pos": "n."
+    },
+    "wind": {
+      "ipa": "/wɪnd/",
+      "pos": "n."
+    },
+    "corner": {
+      "ipa": "/ˈkɔːnə/",
+      "pos": "n."
+    },
+    "rush": {
+      "ipa": "/rʌʃ/",
+      "pos": "v."
+    },
+    "expect": {
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v."
+    },
+    "lift": {
+      "ipa": "/lɪft/",
+      "pos": "v."
+    },
+    "land": {
+      "ipa": "/lænd/",
+      "pos": "v./n."
+    },
+    "strange": {
+      "ipa": "/streɪndʒ/",
+      "pos": "adj."
+    },
+    "discover": {
+      "ipa": "/dɪˈskʌvə/",
+      "pos": "v."
+    },
+    "treasure": {
+      "ipa": "/ˈtreʒə/",
+      "pos": "n."
+    },
+    "island": {
+      "ipa": "/ˈaɪlənd/",
+      "pos": "n."
+    },
+    "courage": {
+      "ipa": "/ˈkʌrɪdʒ/",
+      "pos": "n."
+    },
+    "hide": {
+      "ipa": "/haɪd/",
+      "pos": "v."
+    },
+    "spread": {
+      "ipa": "/spred/",
+      "pos": "v."
+    },
+    "choose": {
+      "ipa": "/tʃuːz/",
+      "pos": "v."
+    },
+    "forget": {
+      "ipa": "/fəˈɡet/",
+      "pos": "v."
+    },
+    "ocean": {
+      "ipa": "/ˈəʊʃn/",
+      "pos": "n."
+    },
+    "shine": {
+      "ipa": "/ʃaɪn/",
+      "pos": "v."
+    },
+    "pocket": {
+      "ipa": "/ˈpɒkɪt/",
+      "pos": "n."
+    },
+    "follow": {
+      "ipa": "/ˈfɒləʊ/",
+      "pos": "v."
+    },
+    "deep": {
+      "ipa": "/diːp/",
+      "pos": "adj."
+    },
+    "sudden": {
+      "ipa": "/ˈsʌdn/",
+      "pos": "adj."
+    },
+    "wonder": {
+      "ipa": "/ˈwʌndə/",
+      "pos": "v./n."
+    },
+    "rabbit": {
+      "ipa": "/ˈræbɪt/",
+      "pos": "n."
+    },
+    "notice": {
+      "ipa": "/ˈnəʊtɪs/",
+      "pos": "v."
+    },
+    "empty": {
+      "ipa": "/ˈempti/",
+      "pos": "adj."
+    },
+    "railway": {
+      "ipa": "/ˈreɪlweɪ/",
+      "pos": "n."
+    },
+    "wave": {
+      "ipa": "/weɪv/",
+      "pos": "v./n."
+    },
+    "pass": {
+      "ipa": "/pɑːs/",
+      "pos": "v."
+    },
+    "passenger": {
+      "ipa": "/ˈpæsɪndʒə/",
+      "pos": "n."
+    },
+    "message": {
+      "ipa": "/ˈmesɪdʒ/",
+      "pos": "n."
+    },
+    "safe": {
+      "ipa": "/seɪf/",
+      "pos": "adj."
+    },
+    "send": {
+      "ipa": "/send/",
+      "pos": "v."
+    },
+    "brave": {
+      "ipa": "/breɪv/",
+      "pos": "adj."
+    },
+    "appear": {
+      "ipa": "/əˈpɪə/",
+      "pos": "v."
+    },
+    "present": {
+      "ipa": "/ˈpreznt/",
+      "pos": "n./adj."
+    },
+    "christmas": {
+      "ipa": "/ˈkrɪsməs/",
+      "pos": "n."
+    },
+    "glove": {
+      "ipa": "/ɡlʌv/",
+      "pos": "n."
+    },
+    "army": {
+      "ipa": "/ˈɑːmi/",
+      "pos": "n."
+    },
+    "decide": {
+      "ipa": "/dɪˈsaɪd/",
+      "pos": "v."
+    },
+    "surprised": {
+      "ipa": "/səˈpraɪzd/",
+      "pos": "adj."
+    },
+    "bright": {
+      "ipa": "/braɪt/",
+      "pos": "adj."
+    },
+    "imagine": {
+      "ipa": "/ɪˈmædʒɪn/",
+      "pos": "v."
+    },
+    "term": {
+      "ipa": "/tɜːm/",
+      "pos": "n."
+    },
+    "believe": {
+      "ipa": "/bɪˈliːv/",
+      "pos": "v."
+    },
+    "shadow": {
+      "ipa": "/ˈʃædəʊ/",
+      "pos": "n."
+    },
+    "window": {
+      "ipa": "/ˈwɪndəʊ/",
+      "pos": "n."
+    },
+    "doubt": {
+      "ipa": "/daʊt/",
+      "pos": "n./v."
+    },
+    "magic": {
+      "ipa": "/ˈmædʒɪk/",
+      "pos": "n./adj."
+    },
+    "star": {
+      "ipa": "/stɑː/",
+      "pos": "n."
+    },
+    "adventure": {
+      "ipa": "/ədˈventʃə/",
+      "pos": "n."
+    },
+    "bridge": {
+      "ipa": "/brɪdʒ/",
+      "pos": "n."
+    },
+    "danger": {
+      "ipa": "/ˈdeɪndʒə/",
+      "pos": "n."
+    },
+    "trust": {
+      "ipa": "/trʌst/",
+      "pos": "v./n."
+    },
+    "touch": {
+      "ipa": "/tʌtʃ/",
+      "pos": "v."
+    },
+    "broken": {
+      "ipa": "/ˈbrəʊkən/",
+      "pos": "adj."
+    },
+    "build": {
+      "ipa": "/bɪld/",
+      "pos": "v."
+    },
+    "already": {
+      "ipa": "/ɔːlˈredi/",
+      "pos": "adv."
+    },
+    "yet": {
+      "ipa": "/jet/",
+      "pos": "adv./conj."
+    },
+    "tool": {
+      "ipa": "/tuːl/",
+      "pos": "n."
+    },
+    "rope": {
+      "ipa": "/rəʊp/",
+      "pos": "n."
+    },
+    "tent": {
+      "ipa": "/tent/",
+      "pos": "n."
+    },
+    "sand": {
+      "ipa": "/sænd/",
+      "pos": "n."
+    },
+    "beach": {
+      "ipa": "/biːtʃ/",
+      "pos": "n."
+    },
+    "print": {
+      "ipa": "/prɪnt/",
+      "pos": "n./v."
+    },
+    "experience": {
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pos": "n."
+    },
+    "since": {
+      "ipa": "/sɪns/",
+      "pos": "prep./conj."
+    },
+    "stay": {
+      "ipa": "/steɪ/",
+      "pos": "v."
+    },
+    "poor": {
+      "ipa": "/pɔː/",
+      "pos": "adj."
+    },
+    "bread": {
+      "ipa": "/bred/",
+      "pos": "n."
+    },
+    "snow": {
+      "ipa": "/snəʊ/",
+      "pos": "n./v."
+    },
+    "winter": {
+      "ipa": "/ˈwɪntə/",
+      "pos": "n."
+    },
+    "tower": {
+      "ipa": "/ˈtaʊə/",
+      "pos": "n."
+    },
+    "heart": {
+      "ipa": "/hɑːt/",
+      "pos": "n."
+    },
+    "value": {
+      "ipa": "/ˈvæljuː/",
+      "pos": "n./v."
+    },
+    "remain": {
+      "ipa": "/rɪˈmeɪn/",
+      "pos": "v."
+    },
+    "solve": {
+      "ipa": "/sɒlv/",
+      "pos": "v."
+    },
+    "fact": {
+      "ipa": "/fækt/",
+      "pos": "n."
+    },
+    "street": {
+      "ipa": "/striːt/",
+      "pos": "n."
+    },
+    "floor": {
+      "ipa": "/flɔː/",
+      "pos": "n."
+    },
+    "silent": {
+      "ipa": "/ˈsaɪlənt/",
+      "pos": "adj."
+    },
+    "explain": {
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v."
+    },
+    "note": {
+      "ipa": "/nəʊt/",
+      "pos": "n./v."
+    },
+    "truth": {
+      "ipa": "/truːθ/",
+      "pos": "n."
+    },
+    "reason": {
+      "ipa": "/ˈriːzn/",
+      "pos": "n."
+    },
+    "clock": {
+      "ipa": "/klɒk/",
+      "pos": "n."
+    },
+    "bell": {
+      "ipa": "/bel/",
+      "pos": "n."
+    },
+    "machine": {
+      "ipa": "/məˈʃiːn/",
+      "pos": "n."
+    },
+    "century": {
+      "ipa": "/ˈsentʃəri/",
+      "pos": "n."
+    },
+    "past": {
+      "ipa": "/pɑːst/",
+      "pos": "n./prep."
+    },
+    "speed": {
+      "ipa": "/spiːd/",
+      "pos": "n."
+    },
+    "succeed": {
+      "ipa": "/səkˈsiːd/",
+      "pos": "v."
+    },
+    "artist": {
+      "ipa": "/ˈɑːtɪst/",
+      "pos": "n."
+    },
+    "prefer": {
+      "ipa": "/prɪˈfɜː/",
+      "pos": "v."
+    },
+    "surprise": {
+      "ipa": "/səˈpraɪz/",
+      "pos": "n./v."
+    },
+    "soil": {
+      "ipa": "/sɔɪl/",
+      "pos": "n."
+    },
+    "grow": {
+      "ipa": "/ɡrəʊ/",
+      "pos": "v."
+    },
+    "understand": {
+      "ipa": "/ˌʌndəˈstænd/",
+      "pos": "v."
+    },
+    "seem": {
+      "ipa": "/siːm/",
+      "pos": "v."
+    },
+    "cloud": {
+      "ipa": "/klaʊd/",
+      "pos": "n."
+    },
+    "shout": {
+      "ipa": "/ʃaʊt/",
+      "pos": "v./n."
+    },
+    "keep": {
+      "ipa": "/kiːp/",
+      "pos": "v."
+    },
+    "hole": {
+      "ipa": "/həʊl/",
+      "pos": "n."
+    },
+    "hurry": {
+      "ipa": "/ˈhʌri/",
+      "pos": "v./n."
+    },
+    "train": {
+      "ipa": "/treɪn/",
+      "pos": "n./v."
+    },
+    "station": {
+      "ipa": "/ˈsteɪʃn/",
+      "pos": "n."
+    },
+    "fruit": {
+      "ipa": "/fruːt/",
+      "pos": "n."
+    },
+    "knock": {
+      "ipa": "/nɒk/",
+      "pos": "v./n."
+    },
+    "travel": {
+      "ipa": "/ˈtrævl/",
+      "pos": "v./n."
+    },
+    "gift": {
+      "ipa": "/ɡɪft/",
+      "pos": "n."
+    },
+    "sister": {
+      "ipa": "/ˈsɪstə/",
+      "pos": "n."
+    },
+    "silver": {
+      "ipa": "/ˈsɪlvə/",
+      "pos": "n./adj."
+    },
+    "spend": {
+      "ipa": "/spend/",
+      "pos": "v."
+    },
+    "return": {
+      "ipa": "/rɪˈtɜːn/",
+      "pos": "v./n."
+    },
+    "guess": {
+      "ipa": "/ɡes/",
+      "pos": "v./n."
+    },
+    "remember": {
+      "ipa": "/rɪˈmembə/",
+      "pos": "v."
+    },
+    "grade": {
+      "ipa": "/ɡreɪd/",
+      "pos": "n."
+    },
+    "practice": {
+      "ipa": "/ˈpræktɪs/",
+      "pos": "n./v."
+    },
+    "reach": {
+      "ipa": "/riːtʃ/",
+      "pos": "v."
+    },
+    "prepare": {
+      "ipa": "/prɪˈpeə/",
+      "pos": "v."
+    },
+    "sign": {
+      "ipa": "/saɪn/",
+      "pos": "n./v."
+    },
+    "repeat": {
+      "ipa": "/rɪˈpiːt/",
+      "pos": "v."
+    },
+    "moon": {
+      "ipa": "/muːn/",
+      "pos": "n."
+    },
+    "forest": {
+      "ipa": "/ˈfɒrɪst/",
+      "pos": "n."
+    },
+    "protect": {
+      "ipa": "/prəˈtekt/",
+      "pos": "v."
+    },
+    "wing": {
+      "ipa": "/wɪŋ/",
+      "pos": "n."
+    },
+    "spirit": {
+      "ipa": "/ˈspɪrɪt/",
+      "pos": "n."
+    },
+    "horse": {
+      "ipa": "/hɔːs/",
+      "pos": "n."
+    },
+    "patient": {
+      "ipa": "/ˈpeɪʃnt/",
+      "pos": "adj./n."
+    },
+    "refuse": {
+      "ipa": "/rɪˈfjuːz/",
+      "pos": "v."
+    },
+    "warn": {
+      "ipa": "/wɔːn/",
+      "pos": "v."
+    },
+    "save": {
+      "ipa": "/seɪv/",
+      "pos": "v."
+    },
+    "heavy": {
+      "ipa": "/ˈhevi/",
+      "pos": "adj."
+    }
+  },
+  "literaryWords": [
+    {
+      "word": "Phileas",
+      "display": "Phileas Fogg",
+      "tier": "name",
+      "gloss": "菲利亚·福格（《八十天环游地球》主角，像钟表一样准时的伦敦绅士）",
+      "variants": [
+        "Fogg",
+        "Phileas Fogg"
+      ]
+    },
+    {
+      "word": "Passepartout",
+      "display": "Passepartout",
+      "ipa": "/ˌpæspɑːˈtuː/",
+      "tier": "name",
+      "gloss": "路路通（福格先生新雇的法国随从，性格热情灵活）"
+    },
+    {
+      "word": "Mole",
+      "display": "Mole",
+      "ipa": "/məʊl/",
+      "tier": "name",
+      "gloss": "鼹鼠（《柳林风声》主角之一，善良好奇）"
+    },
+    {
+      "word": "Tom",
+      "display": "Tom Sawyer",
+      "tier": "name",
+      "gloss": "汤姆·索亚（马克·吐温笔下机智爱冒险的美国少年）",
+      "variants": [
+        "Sawyer",
+        "Tom Sawyer"
+      ]
+    },
+    {
+      "word": "Ben",
+      "display": "Ben Rogers",
+      "tier": "name",
+      "gloss": "本·罗杰斯（被汤姆用计心甘情愿交出苹果替他刷墙的小伙伴）",
+      "variants": [
+        "Rogers",
+        "Ben Rogers"
+      ]
+    },
+    {
+      "word": "Mary",
+      "display": "Mary Lennox",
+      "tier": "name",
+      "gloss": "玛丽（《秘密花园》10岁女主角，唤醒了荒废十年的花园）"
+    },
+    {
+      "word": "Dickon",
+      "display": "Dickon",
+      "tier": "name",
+      "gloss": "迪肯（《秘密花园》里懂鸟兽语言的约克郡少年）"
+    },
+    {
+      "word": "Dorothy",
+      "display": "Dorothy",
+      "ipa": "/ˈdɒrəθi/",
+      "tier": "name",
+      "gloss": "多萝西（《绿野仙踪》女主角，被龙卷风吹到奥兹国的小女孩）",
+      "variants": [
+        "Dorothy's"
+      ]
+    },
+    {
+      "word": "Toto",
+      "display": "Toto",
+      "tier": "name",
+      "gloss": "托托（多萝西忠实可爱的小黑狗）"
+    },
+    {
+      "word": "Em",
+      "display": "Aunt Em",
+      "tier": "name",
+      "gloss": "埃姆婶婶（多萝西的婶婶，亨利叔叔是 Uncle Henry）",
+      "variants": [
+        "Henry"
+      ]
+    },
+    {
+      "word": "Jim",
+      "display": "Jim Hawkins",
+      "tier": "name",
+      "gloss": "吉姆·霍金斯（《金银岛》少年主角，偶然得到海盗藏宝图）"
+    },
+    {
+      "word": "Livesey",
+      "display": "Dr. Livesey",
+      "tier": "name",
+      "gloss": "李甫西医生（《金银岛》中冷静睿智的医生；Squire 为特里劳尼乡绅）",
+      "variants": [
+        "Dr",
+        "Squire"
+      ]
+    },
+    {
+      "word": "Alice",
+      "display": "Alice",
+      "ipa": "/ˈælɪs/",
+      "tier": "name",
+      "gloss": "爱丽丝（追着揣怀表的白兔掉进奇幻树洞的小女孩）",
+      "variants": [
+        "Dinah"
+      ]
+    },
+    {
+      "word": "Bobbie",
+      "display": "Bobbie",
+      "tier": "name",
+      "gloss": "芭比（《铁路边的孩子们》机智勇敢的大姐；妹妹是 Phyllis）",
+      "variants": [
+        "Phyllis"
+      ]
+    },
+    {
+      "word": "Jo",
+      "display": "Jo March",
+      "tier": "name",
+      "gloss": "乔·马奇（《小妇人》四姐妹中的老二，热爱写作；姐妹有 Meg、Beth、Amy）",
+      "variants": [
+        "Meg",
+        "Amy",
+        "Beth"
+      ]
+    },
+    {
+      "word": "Anne",
+      "display": "Anne Shirley",
+      "tier": "name",
+      "gloss": "安妮·雪莉（《绿山墙的安妮》想象力爆棚的红发少女；挚友 Diana，养父母 Matthew 与 Marilla）",
+      "variants": [
+        "Diana",
+        "Matthew",
+        "Marilla",
+        "Gables"
+      ]
+    },
+    {
+      "word": "Wendy",
+      "display": "Wendy",
+      "tier": "name",
+      "gloss": "温蒂（《彼得·潘》中跟彼得飞往永无岛 Neverland 的女孩；弟弟 John 与 Michael，小精灵 Tinker Bell）",
+      "variants": [
+        "Michael",
+        "John",
+        "Tinker",
+        "Neverland"
+      ]
+    },
+    {
+      "word": "Beauty",
+      "display": "Black Beauty",
+      "tier": "name",
+      "gloss": "黑骏马（《黑骏马》主角；庄园主 Squire Gordon，马夫 John，庄园 Birtwick）",
+      "variants": [
+        "Beauty's",
+        "Gordon",
+        "Birtwick"
+      ]
+    },
+    {
+      "word": "Crusoe",
+      "display": "Robinson Crusoe",
+      "ipa": "/ˈkruːsəʊ/",
+      "tier": "name",
+      "gloss": "鲁滨逊·克鲁索（荒岛求生28年的航海家）"
+    },
+    {
+      "word": "Swallow",
+      "display": "Swallow",
+      "ipa": "/ˈswɒləʊ/",
+      "tier": "name",
+      "gloss": "燕子（《快乐王子》中为帮助穷人放弃飞往埃及 Egypt 的小燕子）",
+      "variants": [
+        "Egypt"
+      ]
+    },
+    {
+      "word": "Holmes",
+      "display": "Sherlock Holmes",
+      "ipa": "/ˈʃɜːlɒk həʊmz/",
+      "tier": "name",
+      "gloss": "夏洛克·福尔摩斯（贝克街大侦探；搭档华生医生 Watson，委托人红发店主 Wilson）",
+      "variants": [
+        "Watson",
+        "Wilson",
+        "Wilson's",
+        "League",
+        "Victorian",
+        "Chronicle",
+        "Freemason"
+      ]
+    },
+    {
+      "word": "strike",
+      "ipa": "/straɪk/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "（钟）敲响；撞击（过去式/分词 struck）",
+      "variants": [
+        "strikes",
+        "struck"
+      ]
+    },
+    {
+      "word": "servant",
+      "ipa": "/ˈsɜːvənt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "仆人、随从"
+    },
+    {
+      "word": "toast",
+      "ipa": "/təʊst/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "烤面包片、吐司"
+    },
+    {
+      "word": "midnight",
+      "ipa": "/ˈmɪdnaɪt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "午夜十二点"
+    },
+    {
+      "word": "routine",
+      "ipa": "/ruːˈtiːn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "日常作息、固定惯例"
+    },
+    {
+      "word": "observe",
+      "ipa": "/əbˈzɜːv/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "注意到、观察到",
+      "variants": [
+        "observed"
+      ]
+    },
+    {
+      "word": "inspection",
+      "ipa": "/ɪnˈspekʃn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "仔细查看、检查"
+    },
+    {
+      "word": "detail",
+      "ipa": "/ˈdiːteɪl/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "细节、详情",
+      "variants": [
+        "details"
+      ]
+    },
+    {
+      "word": "shave",
+      "ipa": "/ʃeɪv/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "刮胡子（shaving-water 刮胡热水）",
+      "variants": [
+        "shaving"
+      ]
+    },
+    {
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "突然地"
+    },
+    {
+      "word": "usually",
+      "ipa": "/ˈjuːʒuəli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "通常、平时"
+    },
+    {
+      "word": "creature",
+      "ipa": "/ˈkriːtʃə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "生物、小生灵"
+    },
+    {
+      "word": "dust",
+      "ipa": "/dʌst/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "灰尘、尘土（dusty 布满灰尘的）",
+      "variants": [
+        "dusty"
+      ]
+    },
+    {
+      "word": "flow",
+      "ipa": "/fləʊ/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "流淌、流动",
+      "variants": [
+        "flows"
+      ]
+    },
+    {
+      "word": "splash",
+      "ipa": "/splæʃ/",
+      "pos": "n./v.",
+      "tier": "lit",
+      "gloss": "扑通溅水声；溅起水花",
+      "variants": [
+        "Haha",
+        "Oops",
+        "Oh"
+      ]
+    },
+    {
+      "word": "absolute",
+      "ipa": "/ˈæbsəluːt/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "十足的、彻底的"
+    },
+    {
+      "word": "jolly",
+      "ipa": "/ˈdʒɒli/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "（英式口语）快活极了的"
+    },
+    {
+      "word": "fence",
+      "ipa": "/fens/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "木栅栏、围栏"
+    },
+    {
+      "word": "barrel",
+      "ipa": "/ˈbærəl/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "大木桶"
+    },
+    {
+      "word": "steamboat",
+      "ipa": "/ˈstiːmbəʊt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "蒸汽轮船（steam 蒸汽）",
+      "variants": [
+        "steam"
+      ]
+    },
+    {
+      "word": "stroke",
+      "ipa": "/strəʊk/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "（画笔或刷子的）一笔、一划"
+    },
+    {
+      "word": "endless",
+      "ipa": "/ˈendləs/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "没完没了的、无尽的"
+    },
+    {
+      "word": "shiny",
+      "ipa": "/ˈʃaɪni/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "闪亮的、发亮的"
+    },
+    {
+      "word": "contemplate",
+      "ipa": "/ˈkɒntəmpleɪt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "端详、沉思打量",
+      "variants": [
+        "contemplated"
+      ]
+    },
+    {
+      "word": "whitewash",
+      "ipa": "/ˈwaɪtwɒʃ/",
+      "pos": "v./n.",
+      "tier": "lit",
+      "gloss": "用白灰水粉刷；白涂料"
+    },
+    {
+      "word": "ought",
+      "ipa": "/ɔːt/",
+      "pos": "modal v.",
+      "tier": "lit",
+      "gloss": "应该（oughtn't to = shouldn't 不应该）",
+      "variants": [
+        "oughtn't",
+        "oughtn’t"
+      ]
+    },
+    {
+      "word": "bulb",
+      "ipa": "/bʌlb/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "（郁金香、水仙等的）花球茎",
+      "variants": [
+        "bulbs"
+      ]
+    },
+    {
+      "word": "dirt",
+      "ipa": "/dɜːt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "泥土、尘垢"
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɒp/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "（小鸟等）蹦跳",
+      "variants": [
+        "hopping"
+      ]
+    },
+    {
+      "word": "kneel",
+      "ipa": "/niːl/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "跪下、蹲跪（过去式 knelt）",
+      "variants": [
+        "kneeling",
+        "knelt"
+      ]
+    },
+    {
+      "word": "neat",
+      "ipa": "/niːt/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "整洁的、匀整的"
+    },
+    {
+      "word": "aside",
+      "ipa": "/əˈsaɪd/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "到旁边、在一边"
+    },
+    {
+      "word": "iron",
+      "ipa": "/ˈaɪən/",
+      "pos": "n./adj.",
+      "tier": "lit",
+      "gloss": "铁；铁制的"
+    },
+    {
+      "word": "sunlight",
+      "ipa": "/ˈsʌnlaɪt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "阳光"
+    },
+    {
+      "word": "robin",
+      "ipa": "/ˈrɒbɪn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "知更鸟（红胸脯小鸟，英国花园常见）"
+    },
+    {
+      "word": "electricity",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "电、电流"
+    },
+    {
+      "word": "cyclone",
+      "ipa": "/ˈsaɪkləʊn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "龙卷风、旋风"
+    },
+    {
+      "word": "prairie",
+      "ipa": "/ˈpreəri/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "北美大草原"
+    },
+    {
+      "word": "trapdoor",
+      "ipa": "/ˈtræpdɔː/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "地板上的活板门（通往地下防风窖）"
+    },
+    {
+      "word": "emerald",
+      "ipa": "/ˈemərəld/",
+      "pos": "n./adj.",
+      "tier": "lit",
+      "gloss": "翡翠、绿宝石；翠绿色的"
+    },
+    {
+      "word": "valley",
+      "ipa": "/ˈvæli/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "山谷、溪谷"
+    },
+    {
+      "word": "pure",
+      "ipa": "/pjʊə/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "清澈纯净的"
+    },
+    {
+      "word": "float",
+      "ipa": "/fləʊt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "漂浮、飘落",
+      "variants": [
+        "floated"
+      ]
+    },
+    {
+      "word": "gasp",
+      "ipa": "/ɡɑːsp/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "倒吸一口气、惊叹",
+      "variants": [
+        "gasped"
+      ]
+    },
+    {
+      "word": "bow",
+      "ipa": "/baʊ/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "弯腰、被风吹弯",
+      "variants": [
+        "bowed"
+      ]
+    },
+    {
+      "word": "roll",
+      "ipa": "/rəʊl/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "翻滚、席卷而来",
+      "variants": [
+        "rolling"
+      ]
+    },
+    {
+      "word": "tightly",
+      "ipa": "/ˈtaɪtli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "紧紧地"
+    },
+    {
+      "word": "gentle",
+      "ipa": "/ˈdʒentl/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "温柔的、轻柔的（gently 轻轻地）",
+      "variants": [
+        "gently"
+      ]
+    },
+    {
+      "word": "twice",
+      "ipa": "/twaɪs/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "两次、两遍"
+    },
+    {
+      "word": "halfway",
+      "ipa": "/ˌhɑːfˈweɪ/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "到一半、半途"
+    },
+    {
+      "word": "shriek",
+      "ipa": "/ʃriːk/",
+      "pos": "n./v.",
+      "tier": "lit",
+      "gloss": "尖啸声、呼啸",
+      "variants": [
+        "shrieking"
+      ]
+    },
+    {
+      "word": "whirl",
+      "ipa": "/wɜːl/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "飞速旋转",
+      "variants": [
+        "whirled"
+      ]
+    },
+    {
+      "word": "captain",
+      "ipa": "/ˈkæptɪn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "船长"
+    },
+    {
+      "word": "chest",
+      "ipa": "/tʃest/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "大木箱；胸膛"
+    },
+    {
+      "word": "oilskin",
+      "ipa": "/ˈɔɪlskɪn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "防水油布"
+    },
+    {
+      "word": "mysterious",
+      "ipa": "/mɪˈstɪəriəs/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "神秘的（名词 mystery 谜团）",
+      "variants": [
+        "mystery"
+      ]
+    },
+    {
+      "word": "seal",
+      "ipa": "/siːl/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "火漆封蜡；印章",
+      "variants": [
+        "seals"
+      ]
+    },
+    {
+      "word": "bay",
+      "ipa": "/beɪ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "海湾",
+      "variants": [
+        "bays"
+      ]
+    },
+    {
+      "word": "port",
+      "ipa": "/pɔːt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "海港、港口"
+    },
+    {
+      "word": "crew",
+      "ipa": "/kruː/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "全体船员"
+    },
+    {
+      "word": "shore",
+      "ipa": "/ʃɔː/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "海岸、岸边",
+      "variants": [
+        "shores",
+        "ashore"
+      ]
+    },
+    {
+      "word": "compass",
+      "ipa": "/ˈkʌmpəs/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "指南针、航海罗盘"
+    },
+    {
+      "word": "sail",
+      "ipa": "/seɪl/",
+      "pos": "n./v.",
+      "tier": "lit",
+      "gloss": "船帆；航行",
+      "variants": [
+        "sails"
+      ]
+    },
+    {
+      "word": "rail",
+      "ipa": "/reɪl/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "船舷栏杆；铁轨",
+      "variants": [
+        "rails",
+        "railing"
+      ]
+    },
+    {
+      "word": "sight",
+      "ipa": "/saɪt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "视野、景象（catch sight of 一眼望见）"
+    },
+    {
+      "word": "twin",
+      "ipa": "/twɪn/",
+      "pos": "adj./n.",
+      "tier": "lit",
+      "gloss": "成双的、双峰的；双胞胎"
+    },
+    {
+      "word": "peak",
+      "ipa": "/piːk/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "山峰、顶峰",
+      "variants": [
+        "peaks"
+      ]
+    },
+    {
+      "word": "turquoise",
+      "ipa": "/ˈtɜːkwɔɪz/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "绿松石般的蔚蓝色"
+    },
+    {
+      "word": "steadily",
+      "ipa": "/ˈstedɪli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "平稳持续地"
+    },
+    {
+      "word": "latitude",
+      "ipa": "/ˈlætɪtjuːd/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "纬度（longitude 经度）",
+      "variants": [
+        "longitude"
+      ]
+    },
+    {
+      "word": "sounding",
+      "ipa": "/ˈsaʊndɪŋ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "（航海）水深测量数据",
+      "variants": [
+        "soundings"
+      ]
+    },
+    {
+      "word": "inlet",
+      "ipa": "/ˈɪnlet/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "小海湾、水湾",
+      "variants": [
+        "inlets"
+      ]
+    },
+    {
+      "word": "particular",
+      "ipa": "/pəˈtɪkjələ/",
+      "pos": "n./adj.",
+      "tier": "lit",
+      "gloss": "详细情况、细节；特定的"
+    },
+    {
+      "word": "anchorage",
+      "ipa": "/ˈæŋkərɪdʒ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "船只停泊处、锚地"
+    },
+    {
+      "word": "shady",
+      "ipa": "/ˈʃeɪdi/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "树荫凉爽的"
+    },
+    {
+      "word": "daisy",
+      "ipa": "/ˈdeɪzi/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "雏菊（小野花）",
+      "variants": [
+        "daisies"
+      ]
+    },
+    {
+      "word": "chain",
+      "ipa": "/tʃeɪn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "花环链；链条"
+    },
+    {
+      "word": "waistcoat",
+      "ipa": "/ˈweɪskəʊt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "西装马甲、背心"
+    },
+    {
+      "word": "hedge",
+      "ipa": "/hedʒ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "树篱"
+    },
+    {
+      "word": "pop",
+      "ipa": "/pɒp/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "嗖地一下钻进/跳出"
+    },
+    {
+      "word": "tunnel",
+      "ipa": "/ˈtʌnl/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "地道、隧道"
+    },
+    {
+      "word": "bookshelf",
+      "ipa": "/ˈbʊkʃelf/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "书架",
+      "variants": [
+        "bookshelves"
+      ]
+    },
+    {
+      "word": "jar",
+      "ipa": "/dʒɑː/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "玻璃果酱罐"
+    },
+    {
+      "word": "curiosity",
+      "ipa": "/ˌkjʊəriˈɒsəti/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "好奇心"
+    },
+    {
+      "word": "peep",
+      "ipa": "/piːp/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "偷偷瞄一眼、窥视",
+      "variants": [
+        "peeped"
+      ]
+    },
+    {
+      "word": "hillside",
+      "ipa": "/ˈhɪlsaɪd/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "山坡"
+    },
+    {
+      "word": "engine",
+      "ipa": "/ˈendʒɪn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "火车头、发动机"
+    },
+    {
+      "word": "roar",
+      "ipa": "/rɔː/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "轰鸣呼啸",
+      "variants": [
+        "roaring"
+      ]
+    },
+    {
+      "word": "handkerchief",
+      "ipa": "/ˈhæŋkətʃɪf/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "手帕",
+      "variants": [
+        "handkerchiefs"
+      ]
+    },
+    {
+      "word": "lean",
+      "ipa": "/liːn/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "探出身子、倾斜倚靠",
+      "variants": [
+        "leaning"
+      ]
+    },
+    {
+      "word": "carriage",
+      "ipa": "/ˈkærɪdʒ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "火车车厢；四轮马车",
+      "variants": [
+        "carriages"
+      ]
+    },
+    {
+      "word": "eagerly",
+      "ipa": "/ˈiːɡəli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "热切期盼地"
+    },
+    {
+      "word": "porter",
+      "ipa": "/ˈpɔːtə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "车站搬运工、站务员"
+    },
+    {
+      "word": "fold",
+      "ipa": "/fəʊld/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "折叠好",
+      "variants": [
+        "folded"
+      ]
+    },
+    {
+      "word": "distant",
+      "ipa": "/ˈdɪstənt/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "远方的、遥远的"
+    },
+    {
+      "word": "cheerfully",
+      "ipa": "/ˈtʃɪəfəli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "高高兴兴地、欢快地"
+    },
+    {
+      "word": "kindness",
+      "ipa": "/ˈkaɪndnəs/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "善良、善意"
+    },
+    {
+      "word": "lair",
+      "ipa": "/leə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "（把隧道比作巨龙藏身的）巢穴"
+    },
+    {
+      "word": "reverse",
+      "ipa": "/rɪˈvɜːs/",
+      "pos": "n./adj.",
+      "tier": "lit",
+      "gloss": "背面、反面"
+    },
+    {
+      "word": "cozy",
+      "ipa": "/ˈkəʊzi/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "温暖舒适的"
+    },
+    {
+      "word": "rug",
+      "ipa": "/rʌɡ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "小地毯、炉前毯"
+    },
+    {
+      "word": "slipper",
+      "ipa": "/ˈslɪpə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "室内便鞋、棉拖鞋",
+      "variants": [
+        "slippers"
+      ]
+    },
+    {
+      "word": "sheet",
+      "ipa": "/ʃiːt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "一张（画纸）；床单",
+      "variants": [
+        "sheets"
+      ]
+    },
+    {
+      "word": "wrap",
+      "ipa": "/ræp/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "包装（礼物）、裹好"
+    },
+    {
+      "word": "ribbon",
+      "ipa": "/ˈrɪbən/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "丝带、缎带"
+    },
+    {
+      "word": "grumble",
+      "ipa": "/ˈɡrʌmbl/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "嘟囔抱怨",
+      "variants": [
+        "grumbled"
+      ]
+    },
+    {
+      "word": "arch",
+      "ipa": "/ɑːtʃ/",
+      "pos": "v./n.",
+      "tier": "lit",
+      "gloss": "搭成拱形；拱门",
+      "variants": [
+        "arching"
+      ]
+    },
+    {
+      "word": "blossom",
+      "ipa": "/ˈblɒsəm/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "果树繁花（如苹果花、樱桃花）",
+      "variants": [
+        "blossoms"
+      ]
+    },
+    {
+      "word": "straw",
+      "ipa": "/strɔː/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "麦秆（straw hat 草帽）"
+    },
+    {
+      "word": "attic",
+      "ipa": "/ˈætɪk/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "屋顶阁楼"
+    },
+    {
+      "word": "wildflower",
+      "ipa": "/ˈwaɪldflaʊə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "野花",
+      "variants": [
+        "wildflowers"
+      ]
+    },
+    {
+      "word": "chapter",
+      "ipa": "/ˈtʃæptə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "（书的）章节",
+      "variants": [
+        "chapters"
+      ]
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "乡间小径、小路"
+    },
+    {
+      "word": "stream",
+      "ipa": "/striːm/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "清澈小溪"
+    },
+    {
+      "word": "schoolhouse",
+      "ipa": "/ˈskuːlhaʊs/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "乡村学校木屋"
+    },
+    {
+      "word": "earn",
+      "ipa": "/ɜːn/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "赢得（奖学金/赞誉）、挣得"
+    },
+    {
+      "word": "brand",
+      "ipa": "/brænd/",
+      "pos": "adj./n.",
+      "tier": "lit",
+      "gloss": "全新的（brand-new 崭新的）"
+    },
+    {
+      "word": "admit",
+      "ipa": "/ədˈmɪt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "承认",
+      "variants": [
+        "admitted"
+      ]
+    },
+    {
+      "word": "mournfully",
+      "ipa": "/ˈmɔːnfəli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "忧伤惋惜地"
+    },
+    {
+      "word": "warrant",
+      "ipa": "/ˈwɒrənt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "（老式口语 I'll warrant）我敢打包票"
+    },
+    {
+      "word": "nursery",
+      "ipa": "/ˈnɜːsəri/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "儿童卧室"
+    },
+    {
+      "word": "fairy",
+      "ipa": "/ˈfeəri/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "小仙子、小精灵",
+      "variants": [
+        "fairies"
+      ]
+    },
+    {
+      "word": "sprinkle",
+      "ipa": "/ˈsprɪŋkl/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "撒下（仙尘）",
+      "variants": [
+        "sprinkles"
+      ]
+    },
+    {
+      "word": "teddy",
+      "ipa": "/ˈtedi/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "泰迪熊玩偶"
+    },
+    {
+      "word": "rooftop",
+      "ipa": "/ˈruːftɒp/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "屋顶",
+      "variants": [
+        "rooftops",
+        "roofs"
+      ]
+    },
+    {
+      "word": "soar",
+      "ipa": "/sɔː/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "展翅高飞、翱翔"
+    },
+    {
+      "word": "mermaid",
+      "ipa": "/ˈmɜːmeɪd/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "美人鱼",
+      "variants": [
+        "mermaids"
+      ]
+    },
+    {
+      "word": "adventure",
+      "ipa": "/ədˈventʃə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "奇遇、冒险"
+    },
+    {
+      "word": "clap",
+      "ipa": "/klæp/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "拍手鼓掌"
+    },
+    {
+      "word": "skip",
+      "ipa": "/skɪp/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "蹦蹦跳跳；略过",
+      "variants": [
+        "skipping"
+      ]
+    },
+    {
+      "word": "meadow",
+      "ipa": "/ˈmedəʊ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "芳草牧场、草甸"
+    },
+    {
+      "word": "colt",
+      "ipa": "/kəʊlt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "小马驹"
+    },
+    {
+      "word": "glossy",
+      "ipa": "/ˈɡlɒsi/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "毛色油亮有光泽的"
+    },
+    {
+      "word": "bite",
+      "ipa": "/baɪt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "咬"
+    },
+    {
+      "word": "stable",
+      "ipa": "/ˈsteɪbl/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "温暖马厩"
+    },
+    {
+      "word": "groom",
+      "ipa": "/ɡruːm/",
+      "pos": "n./v.",
+      "tier": "lit",
+      "gloss": "马夫；刷洗照料马匹"
+    },
+    {
+      "word": "pat",
+      "ipa": "/pæt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "轻拍安抚",
+      "variants": [
+        "patted"
+      ]
+    },
+    {
+      "word": "patience",
+      "ipa": "/ˈpeɪʃns/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "耐心（patiently 耐心地）",
+      "variants": [
+        "patiently"
+      ]
+    },
+    {
+      "word": "stormy",
+      "ipa": "/ˈstɔːmi/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "暴风雨的"
+    },
+    {
+      "word": "swollen",
+      "ipa": "/ˈswəʊlən/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "暴涨的（河水）"
+    },
+    {
+      "word": "bran",
+      "ipa": "/bræn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "麦麸（bran mash 喂马的热麦麸糊）",
+      "variants": [
+        "mash"
+      ]
+    },
+    {
+      "word": "heaven",
+      "ipa": "/ˈhevn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "天空；感叹词 thank heavens 谢天谢地",
+      "variants": [
+        "heavens"
+      ]
+    },
+    {
+      "word": "lit",
+      "ipa": "/lɪt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "点亮（light 的过去式）"
+    },
+    {
+      "word": "frightened",
+      "ipa": "/ˈfraɪtnd/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "受惊害怕的"
+    },
+    {
+      "word": "tremble",
+      "ipa": "/ˈtrembl/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "发抖、战栗",
+      "variants": [
+        "trembled"
+      ]
+    },
+    {
+      "word": "trot",
+      "ipa": "/trɒt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "（马）小跑前进"
+    },
+    {
+      "word": "raft",
+      "ipa": "/rɑːft/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "木筏"
+    },
+    {
+      "word": "useful",
+      "ipa": "/ˈjuːsfl/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "有用的"
+    },
+    {
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "山洞、岩洞"
+    },
+    {
+      "word": "grain",
+      "ipa": "/ɡreɪn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "谷物、麦粒"
+    },
+    {
+      "word": "clay",
+      "ipa": "/kleɪ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "陶土、黏土"
+    },
+    {
+      "word": "bake",
+      "ipa": "/beɪk/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "烘烤、烧制陶器",
+      "variants": [
+        "baked"
+      ]
+    },
+    {
+      "word": "parrot",
+      "ipa": "/ˈpærət/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "鹦鹉"
+    },
+    {
+      "word": "footprint",
+      "ipa": "/ˈfʊtprɪnt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "脚印、足迹"
+    },
+    {
+      "word": "castaway",
+      "ipa": "/ˈkɑːstəweɪ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "流落荒岛的遇难者"
+    },
+    {
+      "word": "column",
+      "ipa": "/ˈkɒləm/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "高耸石柱"
+    },
+    {
+      "word": "ruby",
+      "ipa": "/ˈruːbi/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "红宝石"
+    },
+    {
+      "word": "warmth",
+      "ipa": "/wɔːmθ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "温暖、暖意"
+    },
+    {
+      "word": "noble",
+      "ipa": "/ˈnəʊbl/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "高尚的、高贵的（比较级 nobler）",
+      "variants": [
+        "nobler"
+      ]
+    },
+    {
+      "word": "snowy",
+      "ipa": "/ˈsnəʊi/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "白雪覆盖的"
+    },
+    {
+      "word": "sleeve",
+      "ipa": "/sliːv/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "衣袖"
+    },
+    {
+      "word": "lately",
+      "ipa": "/ˈleɪtli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "近来、最近（现在完成时高频信号词！）"
+    },
+    {
+      "word": "assistant",
+      "ipa": "/əˈsɪstənt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "助手、店员",
+      "variants": [
+        "assistant's"
+      ]
+    },
+    {
+      "word": "pavement",
+      "ipa": "/ˈpeɪvmənt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "石板人行道"
+    },
+    {
+      "word": "inspector",
+      "ipa": "/ɪnˈspektə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "警探、巡官"
+    },
+    {
+      "word": "crate",
+      "ipa": "/kreɪt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "大木条箱",
+      "variants": [
+        "crates"
+      ]
+    },
+    {
+      "word": "slab",
+      "ipa": "/slæb/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "厚石板"
+    },
+    {
+      "word": "thief",
+      "ipa": "/θiːf/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "盗贼、小偷"
+    },
+    {
+      "word": "clue",
+      "ipa": "/kluː/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "破案线索"
+    },
+    {
+      "word": "fingerprint",
+      "ipa": "/ˈfɪŋɡəprɪnt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "指纹"
+    },
+    {
+      "word": "brilliant",
+      "ipa": "/ˈbrɪliənt/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "精彩绝伦的、绝妙的",
+      "variants": [
+        "Brilliant"
+      ]
+    },
+    {
+      "word": "tense",
+      "ipa": "/tens/",
+      "pos": "n./adj.",
+      "tier": "lit",
+      "gloss": "（语法）时态；紧张的",
+      "variants": [
+        "tenses"
+      ]
+    },
+    {
+      "word": "beyond",
+      "ipa": "/bɪˈjɒnd/",
+      "pos": "prep.",
+      "tier": "lit",
+      "gloss": "除……之外；超越",
+      "variants": [
+        "Beyond"
+      ]
+    },
+    {
+      "word": "obvious",
+      "ipa": "/ˈɒbviəs/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "显而易见的"
+    },
+    {
+      "word": "considerable",
+      "ipa": "/kənˈsɪdərəbl/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "相当大的、可观的"
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "数量、总量"
+    },
+    {
+      "word": "manual",
+      "ipa": "/ˈmænjuəl/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "体力的、手工的（manual labour 体力活）",
+      "variants": [
+        "labour"
+      ]
+    },
+    {
+      "word": "snuff",
+      "ipa": "/snʌf/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "鼻烟（19世纪绅士习惯）"
+    },
+    {
+      "word": "deduce",
+      "ipa": "/dɪˈdjuːs/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "推理、演绎出"
+    },
+    {
+      "word": "brass",
+      "ipa": "/brɑːs/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "黄铜"
+    },
+    {
+      "word": "ventilator",
+      "ipa": "/ˈventɪleɪtə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "墙壁通风口"
+    },
+    {
+      "word": "fake",
+      "ipa": "/feɪk/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "假的、伪造的"
+    },
+    {
+      "word": "gleam",
+      "ipa": "/ɡliːm/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "闪烁微光",
+      "variants": [
+        "gleaming"
+      ]
+    },
+    {
+      "word": "highway",
+      "ipa": "/ˈhaɪweɪ/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "大道、公路"
+    },
+    {
+      "word": "amazed",
+      "ipa": "/əˈmeɪzd/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "惊叹不已的"
+    },
+    {
+      "word": "crystal",
+      "ipa": "/ˈkrɪstl/",
+      "pos": "n./adj.",
+      "tier": "lit",
+      "gloss": "水晶；晶莹剔透的"
+    },
+    {
+      "word": "lever",
+      "ipa": "/ˈliːvə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "操纵杆、拉杆"
+    },
+    {
+      "word": "workshop",
+      "ipa": "/ˈwɜːkʃɒp/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "工坊、工作室"
+    },
+    {
+      "word": "vanish",
+      "ipa": "/ˈvænɪʃ/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "突然消失不见",
+      "variants": [
+        "vanished"
+      ]
+    },
+    {
+      "word": "dawn",
+      "ipa": "/dɔːn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "黎明、破晓"
+    },
+    {
+      "word": "timeline",
+      "ipa": "/ˈtaɪmlaɪn/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "时间轴、时间线"
+    },
+    {
+      "word": "await",
+      "ipa": "/əˈweɪt/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "等待、静候（= wait for）",
+      "variants": [
+        "awaits"
+      ]
+    },
+    {
+      "word": "thrill",
+      "ipa": "/θrɪl/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "一阵战栗或激动"
+    },
+    {
+      "word": "terror",
+      "ipa": "/ˈterə/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "极度恐惧"
+    },
+    {
+      "word": "fate",
+      "ipa": "/feɪt/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "命运"
+    },
+    {
+      "word": "silence",
+      "ipa": "/ˈsaɪləns/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "寂静、无声"
+    },
+    {
+      "word": "whistle",
+      "ipa": "/ˈwɪsl/",
+      "pos": "n./v.",
+      "tier": "lit",
+      "gloss": "口哨声；吹口哨"
+    },
+    {
+      "word": "herald",
+      "ipa": "/ˈherəld/",
+      "pos": "n.",
+      "tier": "lit",
+      "gloss": "先兆、报信者"
+    },
+    {
+      "word": "subside",
+      "ipa": "/səbˈsaɪd/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "平息、缓缓落定",
+      "variants": [
+        "subsiding"
+      ]
+    },
+    {
+      "word": "stir",
+      "ipa": "/stɜː/",
+      "pos": "n./v.",
+      "tier": "lit",
+      "gloss": "微动、飘动"
+    },
+    {
+      "word": "further",
+      "ipa": "/ˈfɜːðə/",
+      "pos": "adj./adv.",
+      "tier": "lit",
+      "gloss": "更远的（far 的比较级）"
+    },
+    {
+      "word": "tore",
+      "ipa": "/tɔː/",
+      "pos": "v.",
+      "tier": "lit",
+      "gloss": "疾驰冲出；撕裂（tear 的过去式）"
+    },
+    {
+      "word": "golden",
+      "ipa": "/ˈɡəʊldən/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "金色的、黄金般的"
+    },
+    {
+      "word": "wooden",
+      "ipa": "/ˈwʊdn/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "木制的"
+    },
+    {
+      "word": "sleepy",
+      "ipa": "/ˈsliːpi/",
+      "pos": "adj.",
+      "tier": "lit",
+      "gloss": "困倦想睡的"
+    },
+    {
+      "word": "certainly",
+      "ipa": "/ˈsɜːtnli/",
+      "pos": "adv.",
+      "tier": "lit",
+      "gloss": "当然、必定",
+      "variants": [
+        "Certainly"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "phrase": "wake up",
+      "forms": [
+        "wakes up",
+        "waking up",
+        "woke up"
+      ],
+      "zh": "醒来、苏醒",
+      "tip": "第三人称单数 wakes up，过去式 woke up。"
+    },
+    {
+      "phrase": "right on time",
+      "forms": [
+        "right on time"
+      ],
+      "zh": "分秒不差、准时",
+      "tip": "right 强调时间恰好。"
+    },
+    {
+      "phrase": "put on",
+      "forms": [
+        "puts on",
+        "putting on"
+      ],
+      "zh": "穿上、戴上",
+      "tip": "脱下衣物用 take off。"
+    },
+    {
+      "phrase": "half past",
+      "forms": [
+        "half-past",
+        "half-past eleven",
+        "half-past seven"
+      ],
+      "zh": "……点半",
+      "tip": "half past eleven 表示十一点半。"
+    },
+    {
+      "phrase": "in surprise",
+      "forms": [
+        "in surprise"
+      ],
+      "zh": "惊讶地",
+      "tip": "对照 in silence（沉默地）。"
+    },
+    {
+      "phrase": "by the river",
+      "forms": [
+        "by the river"
+      ],
+      "zh": "在河边",
+      "tip": "by 在这里表示“在……旁边”。"
+    },
+    {
+      "phrase": "how to",
+      "forms": [
+        "how to row"
+      ],
+      "zh": "如何做……",
+      "tip": "how to 后接动词原形。"
+    },
+    {
+      "phrase": "right now",
+      "forms": [
+        "right now"
+      ],
+      "zh": "此时此刻、眼下",
+      "tip": "常和现在进行时连用。"
+    },
+    {
+      "phrase": "belong to",
+      "forms": [
+        "belongs to",
+        "belong to"
+      ],
+      "zh": "属于……",
+      "tip": "表示归属，常用一般现在时。"
+    },
+    {
+      "phrase": "take out",
+      "forms": [
+        "took it out",
+        "take out"
+      ],
+      "zh": "取出、拿出",
+      "tip": "代词放在中间，如 took it out。"
+    },
+    {
+      "phrase": "catch sight of",
+      "forms": [
+        "caught sight of"
+      ],
+      "zh": "一眼望见、突然看见",
+      "tip": "过去式是 caught sight of。"
+    },
+    {
+      "phrase": "set sail",
+      "forms": [
+        "set sail"
+      ],
+      "zh": "扬帆起航",
+      "tip": "set 的过去式仍是 set。"
+    },
+    {
+      "phrase": "run by",
+      "forms": [
+        "ran by",
+        "ran past"
+      ],
+      "zh": "从旁边跑过",
+      "tip": "也可以说 run past。"
+    },
+    {
+      "phrase": "be going to",
+      "forms": [
+        "am going to",
+        "is going to",
+        "are going to",
+        "was going to",
+        "were going to"
+      ],
+      "zh": "打算……、将要……",
+      "tip": "to 后接动词原形。"
+    },
+    {
+      "phrase": "can't wait to",
+      "forms": [
+        "can't wait to"
+      ],
+      "zh": "迫不及待地想……",
+      "tip": "to 后接动词原形，for 后接名词。"
+    },
+    {
+      "phrase": "as soon as",
+      "forms": [
+        "as soon as"
+      ],
+      "zh": "一……就……",
+      "tip": "谈将来时，时间从句常用一般现在时。"
+    },
+    {
+      "phrase": "believe in",
+      "forms": [
+        "believe in",
+        "believes in"
+      ],
+      "zh": "相信……的存在、信赖",
+      "tip": "believe in 也可以表示对某人有信心。"
+    },
+    {
+      "phrase": "take care of",
+      "forms": [
+        "take care of",
+        "took care of"
+      ],
+      "zh": "悉心照料、照顾",
+      "tip": "意思接近 look after。"
+    },
+    {
+      "phrase": "set up",
+      "forms": [
+        "set up"
+      ],
+      "zh": "搭起（帐篷）、建立",
+      "tip": "set 的三种形式相同。"
+    },
+    {
+      "phrase": "have been to",
+      "forms": [
+        "have been to",
+        "has been to"
+      ],
+      "zh": "去过某地",
+      "tip": "强调曾经去过的经历。"
+    },
+    {
+      "phrase": "have gone to",
+      "forms": [
+        "have gone to",
+        "has gone to"
+      ],
+      "zh": "去了某地，尚未回来",
+      "tip": "常表示去了某地还没有回来。"
+    },
+    {
+      "phrase": "have been in",
+      "forms": [
+        "have been in",
+        "has been in"
+      ],
+      "zh": "在某地待了多久",
+      "tip": "强调在某地停留的时间。"
+    },
+    {
+      "phrase": "make a note of",
+      "forms": [
+        "make a note of",
+        "made a note of"
+      ],
+      "zh": "记下、记录下",
+      "tip": "也可用 write down。"
+    },
+    {
+      "phrase": "by the time",
+      "forms": [
+        "By the time",
+        "by the time"
+      ],
+      "zh": "到……的时候为止",
+      "tip": "说过去的先后顺序时，常与 had done 连用。"
+    },
+    {
+      "phrase": "by the end of",
+      "forms": [
+        "By the end of",
+        "by the end of"
+      ],
+      "zh": "到……结束时为止",
+      "tip": "可接 last term、next week 等时间短语。"
+    },
+    {
+      "phrase": "so far",
+      "forms": [
+        "So far",
+        "so far"
+      ],
+      "zh": "到目前为止",
+      "tip": "常与现在完成时连用。"
+    }
+  ],
+  "contextGloss": {
+    "bank": {
+      "2": "河岸、堤岸（本句非“银行”！）",
+      "7": "河岸、岸边（本句非“银行”！）",
+      "15": "银行（对比第 2、7 章的“河岸”！）"
+    },
+    "watch": {
+      "1": "留意看紧（动词） / 怀表（名词）",
+      "7": "怀表（pocket watch）"
+    },
+    "leaves": {
+      "1": "离开（leave 的三单形式）",
+      "16": "树叶（leaf 的复数形式！）"
+    },
+    "present": {
+      "9": "圣诞礼物（名词）",
+      "16": "现在、当下（对比第 9 章“礼物”）"
+    },
+    "since": {
+      "14": "自从……以来（后接时间起点或过去式从句）"
+    },
+    "for": {
+      "14": "持续达……之久（后接一段时间）",
+      "16": "持续达……之久 / 为了"
+    },
+    "yet": {
+      "1": "然而、可是（连词）",
+      "3": "然而、可是（连词）",
+      "13": "还（没）、尚（完成时否定/疑问句尾）",
+      "14": "然而、可是"
+    },
+    "lie": {
+      "6": "说谎、骗人（didn't lie）",
+      "16": "平躺（过去式 lay：as I lay awake）"
+    },
+    "lay": {
+      "6": "位于、藏在（lie“位于”的过去式！）",
+      "16": "躺着（lie“平躺”的过去式！）"
+    },
+    "fine": {
+      "6": "精良的、上好的（a fine wooden ship）"
+    },
+    "still": {
+      "4": "静止不动的；仍然",
+      "5": "静止的；仍然"
+    },
+    "note": {
+      "15": "笔记、记录（make a note of 记下）"
+    },
+    "second": {
+      "11": "第二个（second star 右边第二颗星）"
+    }
+  }
+}

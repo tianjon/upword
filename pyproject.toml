@@ -1,0 +1,17 @@
+[project]
+name = "upword"
+version = "3.0.0"
+description = "Build and verify Comic English Tenses"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "fonttools==4.69.1",
+    "numpy==2.5.5",
+    "pillow==13.0.0",
+    "pypdf==7.3.1",
+    "pypdfium2==5.15.2",
+]
+
+[tool.uv]
+package = false

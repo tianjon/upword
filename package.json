@@ -1,0 +1,15 @@
+{
+  "name": "upword",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Offline bilingual English reader and printable book builder",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup:browser": "playwright install --only-shell chromium",
+    "test": "node scripts/verify_comic_web.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}
